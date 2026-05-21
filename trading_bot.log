@@ -1,0 +1,2 @@
+2026-05-21 17:39:19,482 - INFO - Market order placed: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'status': 'SUCCESS'}
+2026-05-21 17:40:28,687 - INFO - Limit order placed: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '50000', 'status': 'SUCCESS'}
